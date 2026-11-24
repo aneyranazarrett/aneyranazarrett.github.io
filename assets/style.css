@@ -103,6 +103,15 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.6rem 0; }
   margin: 0.4rem 0 1rem 2rem;
 }
 
+/* ---- Home intro: horizontal photo beside bio (Nov 2026) ---- */
+.home-intro { display: flex; gap: 1.8rem; align-items: center; margin: 0 0 1.6rem; }
+.home-photo-h { flex: 0 0 46%; width: 46%; border-radius: 4px; display: block; }
+.home-intro p { flex: 1; margin: 0; font-size: 0.95rem; line-height: 1.65; }
+@media (max-width: 700px) {
+  .home-intro { flex-direction: column; align-items: stretch; gap: 1.1rem; }
+  .home-photo-h { width: 100%; flex: none; }
+}
+
 /* ---- Working-paper list on home ---- */
 .wplist { list-style: none; padding: 0; margin: 0.4rem 0 1.25rem; }
 .wplist li { margin-bottom: 1rem; }
@@ -204,3 +213,6 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2.6rem 0; }
   .tstat .n { font-size: 1.3rem; }
   .tcards { grid-template-columns: 1fr; }
 }
+
+/* ---- Job market line on home (Nov 2026) ---- */
+.jm-banner { text-align: center; font-size: 1.35rem; font-weight: 700; color: #2171B5; margin: 0.4rem 0 1.6rem; line-height: 1.4; }
